@@ -1,0 +1,11 @@
+.appContainer {
+  min-height: 100vh;
+  background: #f8f9fa;
+}
+
+.authContainer {
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
